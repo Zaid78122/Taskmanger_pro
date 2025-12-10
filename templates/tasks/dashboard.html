@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم – نظام إدارة المهام</title>
+
+    <!-- استدعاء CSS الاحترافي -->
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <h2>TaskManager</h2>
+        </div>
+
+        <div class="user-block">
+            <img src="/static/images/user.png" alt="user avatar">
+            <h4>اسم المستخدم</h4>
+            <p>email@example.com</p>
+        </div>
+
+        <nav class="menu">
+            <a href="#" class="active">الرئيسية</a>
+            <a href="#">مهمة جديدة</a>
+            <a href="#">المهام</a>
+            <a href="#">إعدادات الحساب</a>
+            <a href="#">تسجيل خروج</a>
+        </nav>
+    </aside>
+
+    <!-- Content -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+            <input type="text" placeholder="🔍 ابحث عن مهمة ..." class="search-box">
+            <button class="new-task-btn">+ إضافة مهمة</button>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats">
+            <div class="card">
+                <h3>المهام المعلقة</h3>
+                <span>12</span>
+            </div>
+
+            <div class="card">
+                <h3>قيد التنفيذ</h3>
+                <span>7</span>
+            </div>
+
+            <div class="card">
+                <h3>المكتملة</h3>
+                <span>21</span>
+            </div>
+
+            <div class="card">
+                <h3>إجمالي المهام</h3>
+                <span>40</span>
+            </div>
+        </section>
+
+        <!-- Tasks List -->
+        <section class="tasks-section">
+            <h2>المهام</h2>
+
+            <div class="task-card status-pending">
+                <div class="info">
+                    <h3>تصميم صفحة الدخول</h3>
+                    <p>إنشاء صفحة تسجيل الدخول وتصميمها.</p>
+                </div>
+                <div class="meta">
+                    <span>📅 2025-01-10</span>
+                    <span class="priority high">🔥 عالي</span>
+                </div>
+                <div class="actions">
+                    <button>👁 عرض</button>
+                    <button>✏ تعديل</button>
+                    <button>🗑 حذف</button>
+                </div>
+            </div>
+
+            <div class="task-card status-progress">
+                <div class="info">
+                    <h3>API الاتصال</h3>
+                    <p>ربط الواجهة بالخلفية عبر REST API.</p>
+                </div>
+                <div class="meta">
+                    <span>📅 2025-01-04</span>
+                    <span class="priority medium">⚡ متوسط</span>
+                </div>
+                <div class="actions">
+                    <button>👁 عرض</button>
+                    <button>✏ تعديل</button>
+                    <button>🗑 حذف</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block header %}حذف المهمة{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center mt-5">
+    <div class="col-md-6">
+        <div class="card shadow-sm border-danger">
+            <div class="card-body p-5 text-center">
+                <i class="fas fa-exclamation-triangle fa-4x text-danger mb-4"></i>
+                <h3 class="card-title mb-3">هل أنت متأكد؟</h3>
+                <p class="lead mb-4">هل أنت متأكد أنك تريد حذف المهمة <strong>"{{ task.title }}"</strong>؟ لا يمكن
+                    التراجع عن هذا الإجراء.</p>
+
+                <form method="post">
+                    {% csrf_token %}
+                    <a href="{% url 'dashboard' %}" class="btn btn-secondary btn-lg me-2">إلغاء</a>
+                    <button type="submit" class="btn btn-danger btn-lg"><i class="fas fa-trash me-2"></i>حذف
+                        المهمة</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

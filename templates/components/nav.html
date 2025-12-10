@@ -1,0 +1,12 @@
+<header class="nav-bar">
+    <div class="brand">
+        <h2>TaskManager</h2>
+    </div>
+
+    <nav class="nav-links">
+        <a href="/dashboard/" class="{% if request.path == '/dashboard/' %}active{% endif %}">الرئيسية</a>
+        <a href="/tasks/" class="{% if request.path == '/tasks/' %}active{% endif %}">المهام</a>
+        <a href="/profile/" class="{% if request.path == '/profile/' %}active{% endif %}">الحساب</a>
+        <a href="/logout/">خروج</a>
+    </nav>
+</header>
